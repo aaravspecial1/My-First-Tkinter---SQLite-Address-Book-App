@@ -1,0 +1,2 @@
+# My First Tkinter + SQLite Address Book App
+This is a simple Address Book desktop application built using Python, Tkinter, and SQLite. It’s my first time working with SQLite, and this project helped me understand how databases work alongside a GUI application.  I built this app while learning from Codemy’s YouTube courses, and then debugging, experimenting, and improving the code on my own. Through this project, I learned how to perform basic CRUD operations (Create, Read, Update, Delete) and connect them to a user interface.
